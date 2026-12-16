@@ -1,8 +1,19 @@
 
-def print_hi(name): #הגדרת פונקציה חדשה, מחכה למשתנה ותשמור אותו כname
-    print(f'Hi, {name}')  # הדפסת טקטס למסך, תחליף את name בתוכן האובייקט
+from client_bridge import ClientBridge  # ייבוא המחלקה מהקובץ השני
 
 
-if __name__ == '__main__': #בדיקה האם הקובץ הנוכחי הוא הקובץ הראשי
-    print_hi('PyCharm') # הפעלת הפונקציה שהגדרנו למעלה
+class ClientApp:  # מחלקה ראשית לניהול אפליקציית הלקוח
+    def __init__(self):
+        # יצירת מופע (אובייקט) של גשר התקשורת כחלק מתכונות האפליקציה
+        self.bridge = ClientBridge(host='127.0.0.1', port=12345)
 
+    def run(self):  # מתודה להרצת הלוגיקה של הלקוח
+        print("Client application started.")
+        # דוגמה לשימוש באובייקט התקשורת (אפשר להחליף בלוגיקה האמיתית שלך)
+        # response = self.bridge.send_data('test_action', {'user': 'student'})
+        # print(response)
+
+
+if __name__ == '__main__':  # בדיקה האם זהו הקובץ הראשי שהורץ
+    app = ClientApp()  # יצירת אובייקט מהמחלקה הראשית
+    app.run()          # הפעלת האפליקציה

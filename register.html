@@ -1,187 +1,187 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html> <!-- מגדיר לדפדפן שהקובץ הוא מסוג HTML5 -->
+<html lang="en"> <!-- שפה אנגלית -->
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lmap - Register</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8"> <!-- מגדיר קידוד תווים אוניברסלי על מנת שכל השפות והסימנים יוצגו באופן תקין -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- הופך את האתר לקספונסיבי - מתאים למובייל ולמסמכים שונים -->
+    <title>Lmap - Register</title> <!-- קביעת כותבת שתופיע בלשונית של הדפדפן -->
+    <link rel="stylesheet" href="style.css"> <!--  מקשר את דף הHTML לקובץ העיצוב החיצוני (css)-->
 </head>
-<body>
-    <div class="background-shapes">
-        <div class="shape shape-1"></div>
-        <div class="shape shape-2"></div>
-    </div>
+<body> <!-- תחילת גוף הדף, התכון שהמשתמש רואה על המסך -->
+    <div class="background-shapes"> <!-- תיבה ראשית שמחזיקה את האלמנטים העיצוביים של הרקע -->
+        <div class="shape shape-1"></div> <!-- צורה עיצובית ראשונה ברקע -->
+        <div class="shape shape-2"></div> <!-- צורה עיצובית שנייה ברקע -->
+    </div> <!-- סיום תיבת הרקע -->
 
-    <div class="auth-container">
-        <div class="brand-logo">Lmap</div>
-        <h1>Create your account</h1>
+    <div class="auth-container"> <!-- התיבה המרכזית שמחזיקה את כל תוכן הטופס -->
+        <div class="brand-logo">Lmap</div> <!-- הצגת שם הפרויקט -->
+        <h1>Create your account</h1> <!-- כותרת הראשית של הדף -->
 
-        <form id="registerForm" onsubmit="event.preventDefault();">
+        <form id="registerForm" onsubmit="event.preventDefault();"> <!-- תחילת הטופס, מונע רענון אוטמתי של הדף בשליחה -->
             <!-- שלב א': פרטי המשתמש הרגילים -->
-            <div id="account-info-section">
-                <div class="input-group">
-                    <input type="text" placeholder="Username" id="reg-username" required>
+            <div id="account-info-section"> <!-- קיבוץ השדות הבסיסיים ליצירת שם משתמש -->
+                <div class="input-group"> <!-- עיצוב שדה שם המשתמש -->
+                    <input type="text" placeholder="Username" id="reg-username" required> <!-- תיבת טקסט חובה להזנת שם משתמש -->
                 </div>
-                <div class="input-group">
-                    <input type="email" placeholder="Email Address" id="email" required>
+                <div class="input-group"> <!-- עיצוב שדה כתובת אימייל -->
+                    <input type="email" placeholder="Email Address" id="email" required> <!-- תיבת טקסט חובה להזנת כתובת אימייל -->
                 </div>
-                <div class="input-group">
-                    <input type="password" placeholder="Password" id="reg-password" required>
+                <div class="input-group"> <!-- עיצוב שדה סיסמא -->
+                    <input type="password" placeholder="Password" id="reg-password" required> <!-- תיבת טקסט חובה להזנת סיסמא המסתירה את התווים המוקלדים מטעמי אבטחה -->
                 </div>
                 <!-- רשימת וויזואלית הדינמית לחוקי הסיסמה -->
-                <div class="password-requirements">
-                    <p id="req-length" class="req-item invalid">✖ Between 6 to 15 characters</p>
-                    <p id="req-uppercase" class="req-item invalid">✖ At least one uppercase letter (A-Z)</p>
-                    <p id="req-number" class="req-item invalid">✖ At least one number (0-9)</p>
+                <div class="password-requirements"> <!-- ריכוז שלושה תנאים לסיסמא חזקה -->
+                    <p id="req-length" class="req-item invalid">✖ Between 6 to 15 characters</p> <!-- תנאי לאורך סיסמא בין 6-15 תווים -->
+                    <p id="req-uppercase" class="req-item invalid">✖ At least one uppercase letter (A-Z)</p> <!-- תנאי אות גדולה, לפחות אחת -->
+                    <p id="req-number" class="req-item invalid">✖ At least one number (0-9)</p> <!-- תנאי מספר, לפחות מספר אחד -->
                 </div>
-                <div class="input-group">
-                    <input type="password" placeholder="Confirm Password" id="confirmPassword" required>
+                <div class="input-group"> <!-- עיצוב שדה אימות סיסמא -->
+                    <input type="password" placeholder="Confirm Password" id="confirmPassword" required> <!-- תיבת קלט חובה לאימות של סיסמא -->
                 </div>
-                <button type="button" class="btn btn-primary" id="goToQuestionsBtn">Continue to Security Questions</button>
+                <button type="button" class="btn btn-primary" id="goToQuestionsBtn">Continue to Security Questions</button> <!-- כפתור לחיץ המעביר את המשתמש לשאלות אבטחה -->
             </div>
 
             <!-- שלב ב': שרשרת 6 שאלות האבטחה -->
-            <div id="security-questions-section" style="display: none;">
-                <div style="background: rgba(231, 76, 60, 0.15); border: 1px solid #e74c3c; padding: 12px; border-radius: 8px; margin-bottom: 20px; font-size: 12px; color: #ff7675; text-align: left; line-height: 1.4;">
-                    ⚠️ <strong>Important Note:</strong> You must remember the exact answers to these 6 questions! They are strictly required to reset or change your password in the future.
+            <div id="security-questions-section" style="display: none;"> <!-- ריכוז שאלות האבטחה והגדרה ששאלות אלו מוסתרות עד שמשתמש מסיים למלא את הפרטים -->
+                <div style="background: rgba(231, 76, 60, 0.15); border: 1px solid #e74c3c; padding: 12px; border-radius: 8px; margin-bottom: 20px; font-size: 12px; color: #ff7675; text-align: left; line-height: 1.4;"> <!-- התרעה בפני המשתמש על חשיבות שאלות האבטחה -->
+                    ⚠️ <strong>Important Note:</strong> You must remember the exact answers to these 6 questions! They are strictly required to reset or change your password in the future. <!-- ההתרעה שהמשתמש מקבל -->
                 </div>
 
-                <div class="question-container">
-                    <div class="step-question active" id="step-1">
-                        <input type="text" placeholder="1. What was the name of your first pet?" id="security-answer-1">
+                <div class="question-container"> <!-- עיצוב שאלות האבטחה -->
+                    <div class="step-question active" id="step-1"> <!-- עיצוב השאלה הראשונה וסימון שלה כפעילה על מנת שהמשתמש יראה אותה -->
+                        <input type="text" placeholder="1. What was the name of your first pet?" id="security-answer-1"> <!-- השאלה עצמה ושדה חובה להזנת התשובה -->
                     </div>
-                    <div class="step-question" id="step-2" style="display: none;">
-                        <input type="text" placeholder="2. In what city were you born?" id="security-answer-2">
+                    <div class="step-question" id="step-2" style="display: none;"> <!-- עיצוב שאלה שנייה והיא מוסתרת כברירת מחדל -->
+                        <input type="text" placeholder="2. In what city were you born?" id="security-answer-2"> <!-- שאלה עצמה ושדה חובה להזנת תשובה -->
                     </div>
-                    <div class="step-question" id="step-3" style="display: none;">
-                        <input type="text" placeholder="3. What was the name of your primary school?" id="security-answer-3">
+                    <div class="step-question" id="step-3" style="display: none;"> <!-- עיצוב שאלה שלישית והיא מוסתרת כברירת מחדל -->
+                        <input type="text" placeholder="3. What was the name of your primary school?" id="security-answer-3"> <!-- שאלה עצמה ושדה חובה להזנת תשובה -->
                     </div>
-                    <div class="step-question" id="step-4" style="display: none;">
-                        <input type="text" placeholder="4. What is your favorite food?" id="security-answer-4">
+                    <div class="step-question" id="step-4" style="display: none;"> <!-- עיצוב שאלה רביעית והיא מוסתרת כברירת מחדל -->
+                        <input type="text" placeholder="4. What is your favorite food?" id="security-answer-4"> <!-- שאלה עצמה ושדה חובה להזנת תשובה -->
                     </div>
-                    <div class="step-question" id="step-5" style="display: none;">
-                        <input type="text" placeholder="5. What is the name of your paternal grandfather?" id="security-answer-5">
+                    <div class="step-question" id="step-5" style="display: none;"> <!-- עיצוב שאלה חמישית והיא מוסתרת כברירת מחדל -->
+                        <input type="text" placeholder="5. What is the name of your paternal grandfather?" id="security-answer-5"> <!-- שאלה עצמה ושדה חובה להזנת תשובה -->
                     </div>
-                    <div class="step-question" id="step-6" style="display: none;">
-                        <input type="text" placeholder="6. What is your mother's maiden name?" id="security-answer-6">
+                    <div class="step-question" id="step-6" style="display: none;"> <!-- עיצוב שאל השישית והיא מוסתרת כברירת מחדל -->
+                        <input type="text" placeholder="6. What is your mother's maiden name?" id="security-answer-6"> <!-- שאלה עצמה ושדה חובה להזנת תשובה -->
                     </div>
                 </div>
 
-                <button type="button" class="btn btn-primary" id="nextQuestionBtn" style="margin-top: 10px;">Next Question (1/6)</button>
-                <button type="button" class="btn btn-primary" id="finalSubmitBtn" style="display: none; margin-top: 10px;">Complete Registration</button>
+                <button type="button" class="btn btn-primary" id="nextQuestionBtn" style="margin-top: 10px;">Next Question (1/6)</button> <!-- כפתור המעביר את המשתמש משאלה לשאלה ומציג את ההתקדמות שלו -->
+                <button type="button" class="btn btn-primary" id="finalSubmitBtn" style="display: none; margin-top: 10px;">Complete Registration</button> <!-- כפתור מוסתר עד שמגיעים לשאלה השישית וברגע שלוחצים עליו הוא מעביר את הנתונים וסיום הרשמה -->
             </div>
         </form>
-        <p class="auth-redirect">Already have an account? <a href="login.html">Login here</a></p>
+        <p class="auth-redirect">Already have an account? <a href="login.html">Login here</a></p> <!-- פסקה בתחתית הטופס שמפנה משתמשים שכבר יש להם חשבון אל דף ההתחברות -->
     </div>
     <script>
         //  פונקציית ההצפנה הרשמית SHA-256 המופעלת מקומית בדפדפן
-        async function hashSHA256(text) {
-            if (!text) return "";
-            const encoder = new TextEncoder();
-            const data = encoder.encode(text);
-            const hashBuffer = await crypto.subtle.digest('SHA-256', data);
-            const hashArray = Array.from(new Uint8Array(hashBuffer));
-            return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+        async function hashSHA256(text) { // הגדרת פונקציה חדשה המקבלת אובייקט הנשמר בשם text
+            if (!text) return ""; // בדיקת תקינות, אם האובייקט ריק או לא קיים המחרוזת נשלחת ריקה ובכך אין שגיאה
+            const encoder = new TextEncoder(); //  המרה של מחרוזת טקטס לביתים בעזרת כלי מובנה של הדפדפן בפורמט UTF8
+            const data = encoder.encode(text); // המרה של הטקסט שהתקבל למערך בינארי
+            const hashBuffer = await crypto.subtle.digest('SHA-256', data); // מפעילה את ממשק האבטחה ומחשבת חתימת SHA-256 עבור המידע
+            const hashArray = Array.from(new Uint8Array(hashBuffer)); // המרה של המערך הבינארי למערך של מספרים גולמיים (0-255) על מנת שיהיה ניתן לעבד אותם
+            return hashArray.map(b => b.toString(16).padStart(2, '0')).join(''); // המרה למחרוזת הקסאדצימלית
         }
 
-        const goToQuestionsBtn = document.getElementById('goToQuestionsBtn');
-        const nextQuestionBtn = document.getElementById('nextQuestionBtn');
-        const finalSubmitBtn = document.getElementById('finalSubmitBtn');
-        let currentStep = 1;
+        const goToQuestionsBtn = document.getElementById('goToQuestionsBtn'); // איתור כפתור המעבר, באמצעות עץ HTML לפי הID שלו
+        const nextQuestionBtn = document.getElementById('nextQuestionBtn'); // איתור כפתור מעבר לשאלה הבאה, שמירה במשתנה הפניה לכפתור שמעביר לשאלה הבאה
+        const finalSubmitBtn = document.getElementById('finalSubmitBtn'); // איתור כפתור הסיום, שמירה במשתנה הפניה לכפתור השליחה הסופית להרשמה
+        let currentStep = 1; // הגדרת משתנה שיעקוב אחרי מספר שאלות האבטחה
 
         // מעבר משלב החשבון לשלב השאלות
-        if (goToQuestionsBtn) {
-            goToQuestionsBtn.addEventListener('click', function() {
-                const regPassword = document.getElementById('reg-password').value;
-                const confirmPassword = document.getElementById('confirmPassword').value;
+        if (goToQuestionsBtn) { // בדיקה שכפתור המעבר באמת קיים על מנת למנוע קריסת קוד
+            goToQuestionsBtn.addEventListener('click', function() { // הגדרת פונקציה שתופעל בכל פעם שמשתמש לוחץ על הכפתור
+                const regPassword = document.getElementById('reg-password').value; // שמירת סיסמא במשתנה
+                const confirmPassword = document.getElementById('confirmPassword').value; // שמירת אימות סיסמא במשתנה
 
-                if (regPassword !== confirmPassword) { alert('שגיאה: הסיסמאות אינן תואמות!'); return; }
-                if (regPassword.length < 6 || regPassword.length > 15 || !/[A-Z]/.test(regPassword) || !/[0-9]/.test(regPassword)) {
-                    alert('שגיאה: הסיסמה אינה עומדת בדרישות האבטחה!'); return;
+                if (regPassword !== confirmPassword) { alert('שגיאה: הסיסמאות אינן תואמות!'); return; } // בדיקה אם הסיסמאות שוות, אם לא קופצת הודעת שגיאה והפונקציה נעצרת
+                if (regPassword.length < 6 || regPassword.length > 15 || !/[A-Z]/.test(regPassword) || !/[0-9]/.test(regPassword)) { // בדיקת עמידות הסיסמא בחוקי הסיסמא
+                    alert('שגיאה: הסיסמה אינה עומדת בדרישות האבטחה!'); return; // התראת אי עמידה בחוקי הסיסמא
                 }
 
-                document.getElementById('account-info-section').style.display = 'none';
-                document.getElementById('security-questions-section').style.display = 'block';
+                document.getElementById('account-info-section').style.display = 'none'; // שינוי הגדרת התצוגה של פרטי החשבון כך שהוא נעלם מהמסך
+                document.getElementById('security-questions-section').style.display = 'block'; // שינוי הגדרת תצוגה של שאלות האבטחה כך שהוא נעלם מהמסך
             });
         }
 
         // ניהול המעבר בין ששת השאלות בשרשרת
-        if (nextQuestionBtn) {
-            nextQuestionBtn.addEventListener('click', function() {
-                const currentInput = document.getElementById(`security-answer-${currentStep}`);
-                if (!currentInput.value.trim()) {
-                    alert(`שגיאה: שאלה מספר ${currentStep} היא שדה חובה!`);
-                    return;
+        if (nextQuestionBtn) { // בדיקה שכפתור שאלה הבאה קיים
+            nextQuestionBtn.addEventListener('click', function() { // הגדרת פונקציה שתופעל בכל פעם שמשתמש לוחץ על הפתור
+                const currentInput = document.getElementById(`security-answer-${currentStep}`); // איתור קלט השאלה המוצג לפי מספר currentstep
+                if (!currentInput.value.trim()) { // בדיקה שהשדה לא ריק
+                    alert(`שגיאה: שאלה מספר ${currentStep} היא שדה חובה!`); // הודעת שגיאה על שדה ריק שהוא חובה
+                    return; // עצירת ביצוע
                 }
 
-                document.getElementById(`step-${currentStep}`).style.display = 'none';
-                currentStep++;
-                document.getElementById(`step-${currentStep}`).style.display = 'block';
-                nextQuestionBtn.innerText = `Next Question (${currentStep}/6)`;
+                document.getElementById(`step-${currentStep}`).style.display = 'none'; // הסתרת שאלה נוכחית
+                currentStep++; // עליה במספר השאלה
+                document.getElementById(`step-${currentStep}`).style.display = 'block'; // צגת שאלה הבאה
+                nextQuestionBtn.innerText = `Next Question (${currentStep}/6)`; // עדכון כיתוב על כפתור ההתקדמות
 
-                if (currentStep === 6) {
-                    nextQuestionBtn.style.display = 'none';
-                    finalSubmitBtn.style.display = 'block';
+                if (currentStep === 6) { // בדיקת הגעה לשאלה האחרונה
+                    nextQuestionBtn.style.display = 'none'; // מעלימה את כפתור שאלת המשך כי אין עוד שאלות לאחר שאלה שישית
+                    finalSubmitBtn.style.display = 'block'; // חשיפת כפתור סיום הרשמה
                 }
             });
         }
 
-        // 🔒 הפעלת ההצפנה מקצה לקצה ושליחת הנתונים המוצפנים לשרת הפייתון
-        if (finalSubmitBtn) {
-            finalSubmitBtn.addEventListener('click', async function() {
-                const finalInput = document.getElementById('security-answer-6');
-                if (!finalInput.value.trim()) { alert('שגיאה: שאלה מספר 6 היא שדה חובה!'); return; }
+        //  הפעלת ההצפנה מקצה לקצה ושליחת הנתונים המוצפנים לשרת הפייתון
+        if (finalSubmitBtn) { // בדיקת קיום כפתור סיום
+            finalSubmitBtn.addEventListener('click', async function() { // הפעלת פונקציה אסינכרונית שתתבצע בזמן המתנה לסיום פעולות ההצפנה
+                const finalInput = document.getElementById('security-answer-6'); // איתור תשובה לשאלה האחרונה
+                if (!finalInput.value.trim()) { alert('שגיאה: שאלה מספר 6 היא שדה חובה!'); return; } // בדיקה שהמשתמש לא השאיר את התשובה לשאלה השישית ריקה
 
-                const regUsername = document.getElementById('reg-username').value;
-                const email = document.getElementById('email').value;
-                const regPassword = document.getElementById('reg-password').value;
+                const regUsername = document.getElementById('reg-username').value; // שליפת שם משתמש
+                const email = document.getElementById('email').value; // שליפת אימייל
+                const regPassword = document.getElementById('reg-password').value; // שליפת סיסמא גולמית
 
                 // גיבוב והצפנת המידע ב-SHA-256 לפני יציאתו מהדפדפן ברשת
-                const encryptedPassword = await hashSHA256(regPassword);
-                const encAns1 = await hashSHA256(document.getElementById('security-answer-1').value.trim().toLowerCase());
+                const encryptedPassword = await hashSHA256(regPassword); // שליחת בקשת הצפנת לסיסמא
+                const encAns1 = await hashSHA256(document.getElementById('security-answer-1').value.trim().toLowerCase()); // הצפנה תשובות לשאלות האבטחה
                 const encAns2 = await hashSHA256(document.getElementById('security-answer-2').value.trim().toLowerCase());
                 const encAns3 = await hashSHA256(document.getElementById('security-answer-3').value.trim().toLowerCase());
                 const encAns4 = await hashSHA256(document.getElementById('security-answer-4').value.trim().toLowerCase());
                 const encAns5 = await hashSHA256(document.getElementById('security-answer-5').value.trim().toLowerCase());
                 const encAns6 = await hashSHA256(document.getElementById('security-answer-6').value.trim().toLowerCase());
 
-                fetch('http://localhost:5000/api/register', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        username: regUsername,
-                        email: email,
-                        password: encryptedPassword,
-                        ans1: encAns1, ans2: encAns2, ans3: encAns3, ans4: encAns4, ans5: encAns5, ans6: encAns6
+                fetch('http://localhost:5000/api/register', { // שליחת בקשה רשת לשרת
+                    method: 'POST', // הגדרת שיטה לשליחה
+                    headers: { 'Content-Type': 'application/json' }, // הגדרת כותרות הבקשה
+                    body: JSON.stringify({ // המרת נתונים למחרוזת JSON
+                        username: regUsername, // צירוף שם המשתמש למפתח בשם USERNAME
+                        email: email, // צירוף אימייל למפתח בשם EMAIL
+                        password: encryptedPassword, // צירוף סיסמא מוצפנת למפתח בשם PASSWORD
+                        ans1: encAns1, ans2: encAns2, ans3: encAns3, ans4: encAns4, ans5: encAns5, ans6: encAns6 // צירוף שש התשובות למפתחות
                     })
                 })
-                .then(response => response.json())
-                .then(data => {
-                    if (data.success) {
-                        alert('ההרשמה המאובטחת הצליחה! הנתונים הוצפנו ב-SHA256 ונשמרו ב-MySQL.');
-                        window.location.href = 'login.html';
+                .then(response => response.json()) // פענוח תשובה מהשרת
+                .then(data => { // קבלת נתונים מפוענחים
+                    if (data.success) { // בדיקת הצלחת הרשמה לאתר
+                        alert('ההרשמה המאובטחת הצליחה! הנתונים הוצפנו ב-SHA256 ונשמרו ב-MySQL.'); // הודעת הצלחה להרשמה
+                        window.location.href = 'login.html'; // ניתוב לדף ההתחברות
                     } else {
-                        alert('שגיאה: ' + data.message);
+                        alert('שגיאה: ' + data.message); // אם ההרשמה לא הצליחה הודעת שגיאה
                     }
                 });
             });
         }
 
         // בדיקת חוזק סיסמה דינמית (משנה קלאסים של CSS)
-        const regPasswordInput = document.getElementById('reg-password');
-        const reqLength = document.getElementById('req-length');
-        const reqUppercase = document.getElementById('req-uppercase');
-        const reqNumber = document.getElementById('req-number');
+        const regPasswordInput = document.getElementById('reg-password'); // איתור שדה סיסמא
+        const reqLength = document.getElementById('req-length'); // איתור שורת תנאי לאורך סיסמא
+        const reqUppercase = document.getElementById('req-uppercase'); // איתור שורת תנאי אות גדולה סיסמא
+        const reqNumber = document.getElementById('req-number'); // איתור שורת תנאי למספר בסיסמא
 
-        if (regPasswordInput) {
-            regPasswordInput.addEventListener('input', function() {
-                const val = regPasswordInput.value;
-                if (val.length >= 6 && val.length <= 15) { reqLength.className = 'req-item valid'; reqLength.innerText = '✔ Between 6 to 15 characters'; }
-                else { reqLength.className = 'req-item invalid'; reqLength.innerText = '✖ Between 6 to 15 characters'; }
-                if (/[A-Z]/.test(val)) { reqUppercase.className = 'req-item valid'; reqUppercase.innerText = '✔ At least one uppercase letter (A-Z)'; }
-                else { reqUppercase.className = 'req-item invalid'; reqUppercase.innerText = '✖ At least one uppercase letter (A-Z)'; }
-                if (/[0-9]/.test(val)) { reqNumber.className = 'req-item valid'; reqNumber.innerText = '✔ At least one number (0-9)'; }
-                else { reqNumber.className = 'req-item invalid'; reqNumber.innerText = '✖ At least one number (0-9)'; }
+        if (regPasswordInput) { // בדיקת קיום שדה הסיסמא
+            regPasswordInput.addEventListener('input', function() { // האזנה להקלדה בזמן אמת
+                const val = regPasswordInput.value; // שמירת ערך נוכחי
+                if (val.length >= 6 && val.length <= 15) { reqLength.className = 'req-item valid'; reqLength.innerText = '✔ Between 6 to 15 characters'; } // עדכון אורך תקין לסיסמא
+                else { reqLength.className = 'req-item invalid'; reqLength.innerText = '✖ Between 6 to 15 characters'; } // עדכון אורך לא תקין לסיסמא
+                if (/[A-Z]/.test(val)) { reqUppercase.className = 'req-item valid'; reqUppercase.innerText = '✔ At least one uppercase letter (A-Z)'; } // עדכון אות גדולה תקין לסיסמא
+                else { reqUppercase.className = 'req-item invalid'; reqUppercase.innerText = '✖ At least one uppercase letter (A-Z)'; } // עדכון אות גדולה לא תקין לסיסמא
+                if (/[0-9]/.test(val)) { reqNumber.className = 'req-item valid'; reqNumber.innerText = '✔ At least one number (0-9)'; } // עדכון מספר תקין לסיסמא
+                else { reqNumber.className = 'req-item invalid'; reqNumber.innerText = '✖ At least one number (0-9)'; } // עדכון מספר לא תקין לסיסמא
             });
         }
     </script>

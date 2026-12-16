@@ -118,7 +118,7 @@ input:focus {
     transition: color 0.2s ease;
 }
 .forgot-password-link a:hover {
-    color: #2ecc71; /* נצבע בירוק המנטה הנעים שלנו בריחוף עכבר */
+    color: #2ecc71; /* נצבע בירוק -     */
     text-decoration: underline;
 }
 
@@ -134,17 +134,17 @@ input:focus {
     margin-bottom: 4px;
     transition: color 0.3s ease;
 }
-/* מצב לא תקין - אדום רך ונעים לעין */
+/* מצב לא תקין - אדום    */
 .req-item.invalid {
     color: #e74c3c;
 }
-/* מצב תקין שהושג - ירוק המנטה המעודן שלנו */
+/* מצב תקין שהושג - ירוק   */
 .req-item.valid {
     color: #2ecc71;
 }
 
 /* ==================================================================== */
-/* קוד חדש: עיצוב קישור שכחתי סיסמה בלוגאין וחיווי הסיסמה הדינמי בהרשמה */
+/*  עיצוב קישור שכחתי סיסמה בלוגאין וחיווי הסיסמה הדינמי בהרשמה */
 /* ==================================================================== */
 
 /* עיצוב קישור שכחתי סיסמה */
@@ -159,7 +159,7 @@ input:focus {
     transition: color 0.2s ease;
 }
 .forgot-password-link a:hover {
-    color: #2ecc71; /* נצבע בירוק מנטה בריחוף */
+    color: #2ecc71; /* נצבע בירוק */
     text-decoration: underline;
 }
 
@@ -175,11 +175,11 @@ input:focus {
     margin-bottom: 4px;
     transition: color 0.3s ease;
 }
-/* מצב לא תקין - אדום רך */
+/* מצב לא תקין - אדום */
 .req-item.invalid {
     color: #e74c3c;
 }
-/* מצב תקין שהושג - ירוק מנטה מעודן */
+/* מצב תקין שהושג - ירוק */
 .req-item.valid {
     color: #2ecc71;
 }
